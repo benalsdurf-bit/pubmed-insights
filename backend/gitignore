@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment and credentials
+.env
+.env.local
+credentials.json
+*.pem
+*.key
+
+# Output files (generated during runs)
+insights-*.json
+insights-*.md
+research-*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build artifacts
+dist/
+build/
