@@ -1,18 +1,30 @@
 {
-  "name": "backend",
+  "name": "pubmed-insights-backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "search-pubmed.js",
+  "description": "PubMed patient journey insights API",
+  "main": "server.js",
   "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "cli": "node research-assistant-v2.js",
+    "journey": "node enhanced-journey.js",
+    "emotional": "node emotional-arc.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keywords": [
+    "pubmed",
+    "patient-journey",
+    "healthcare",
+    "visualization"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
     "@google-cloud/bigquery": "^8.1.1",
     "@google-cloud/vertexai": "^1.10.0",
-    "dotenv": "^17.2.3"
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^4.22.1"
   }
 }
